@@ -1,4 +1,4 @@
-import {
+ import {
   FaHtml5,
   FaCss3Alt,
   FaJs,
@@ -69,10 +69,10 @@ const Skills = () => {
 
   // Custom card colors by category
   const cardColors = {
-    Frontend: "shadow-[0_0_25px_#f97316]",
-    Backend: "shadow-[0_0_25px_#f97316]",
-    Tools: "shadow-[0_0_25px_#f97316]",
-    // "Soft Skills": "shadow-[0_0_25px_#f97316]",
+    Frontend: "shadow-[0_0_25px_#3b82f6]",
+    Backend: "shadow-[0_0_25px_#3b82f6]",
+    Tools: "shadow-[0_0_25px_#3b82f6]",
+    // "Soft Skills": "shadow-[0_0_25px_#3b82f6]",
   };
 
   const categoryIcons = {
@@ -85,17 +85,17 @@ const Skills = () => {
   return (
     <section id="skills" className="py-20 bg-black text-white">
       <div className="lg:w-11/12 mx-auto px-4">
-        <h3 className="text-4xl font-bold text-center text-orange-500 mb-12">
+        <h3 className="text-4xl font-bold text-left text-blue-500 mb-12">
           My Skills
         </h3>
 
-        <div className="grid md:grid-cols-3 gap-10">
+        <div className="grid lg:grid-cols-3 gap-10">
           {Object.entries(categories).map(([category, skills], idx) => (
             <div
               key={idx}
               className={`bg-[#0d0d0d] rounded-xl p-8 ${cardColors[category]} transition-transform hover:scale-[1.02]`}
             >
-              <h4 className="text-2xl font-semibold mb-6 flex items-center gap-2 text-orange-400">
+              <h4 className="text-2xl font-semibold mb-6 flex items-center gap-2 text-blue-400">
                 {categoryIcons[category]}
                 <span>{category}</span>
               </h4>
@@ -106,7 +106,7 @@ const Skills = () => {
                     key={index}
                     className="flex items-center gap-3 bg-[#1a1a1a] hover:bg-[#292929] p-3 rounded-md transition-colors"
                   >
-                    <span className="text-orange-400 text-xl">
+                    <span className="text-blue-400 text-xl">
                       {skill.icon}
                     </span>
                     <span>{skill.name}</span>
@@ -122,7 +122,3 @@ const Skills = () => {
 };
 
 export default Skills;
-
-
-
-

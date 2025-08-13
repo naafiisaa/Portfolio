@@ -13,7 +13,7 @@
 //     >
 //       <div className="max-w-6xl mx-auto">
 //         <h2 className="text-4xl md:text-5xl font-bold text-center mb-12">
-//           <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-yellow-400">
+//           <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-yellow-400">
 //             About Me
 //           </span>
 //         </h2>
@@ -26,25 +26,25 @@
 //               {[
 //                 {
 //                   icon: (
-//                     <FaCode className="text-4xl text-orange-500 animate-bounce mb-2" />
+//                     <FaCode className="text-4xl text-blue-500 animate-bounce mb-2" />
 //                   ),
 //                   label: "Problem Solver",
 //                 },
 //                 {
 //                   icon: (
-//                     <FaBookOpen className="text-4xl text-orange-400 animate-pulse mb-2" />
+//                     <FaBookOpen className="text-4xl text-blue-400 animate-pulse mb-2" />
 //                   ),
 //                   label: "Lifelong Learner",
 //                 },
 //                 {
 //                   icon: (
-//                     <FaPalette className="text-4xl text-orange-300 animate-spin-slow mb-2" />
+//                     <FaPalette className="text-4xl text-blue-300 animate-spin-slow mb-2" />
 //                   ),
 //                   label: "Creative Mind",
 //                 },
 //                 {
 //                   icon: (
-//                     <FaUserAstronaut className="text-4xl text-orange-200 animate-bounce mb-2" />
+//                     <FaUserAstronaut className="text-4xl text-blue-200 animate-bounce mb-2" />
 //                   ),
 //                   label: "Adaptable Explorer",
 //                 },
@@ -65,7 +65,7 @@
 //             <div className="space-y-6 text-lg leading-relaxed text-gray-300">
 //               <p>
 //                 Hi, I'm{" "}
-//                 <span className="text-orange-400 font-semibold">
+//                 <span className="text-blue-400 font-semibold">
 //                   Nafisa Chowdhury
 //                 </span>
 //                 , a passionate and adaptable web developer dedicated to
@@ -75,7 +75,7 @@
 //               </p>
 //               <p>
 //                 I began my programming journey in{" "}
-//                 <span className="text-orange-400 font-semibold">2024</span>,
+//                 <span className="text-blue-400 font-semibold">2024</span>,
 //                 and since then, coding has become more than just a skill —
 //                 it’s my creative outlet. I thrive in solving real-world
 //                 problems through thoughtful design and clean code.
@@ -120,22 +120,22 @@ import {
 const About = () => {
   const traits = [
     {
-      icon: <FaCode className="text-3xl text-orange-400 animate-bounce" />,
+      icon: <FaCode className="text-3xl text-blue-400 animate-bounce" />,
       label: "Problem Solver",
     },
     {
-      icon: <FaBookOpen className="text-3xl text-orange-300 animate-pulse" />,
+      icon: <FaBookOpen className="text-3xl text-blue-300 animate-pulse" />,
       label: "Lifelong Learner",
     },
     {
       icon: (
-        <FaPalette className="text-3xl text-orange-200 animate-spin-slow" />
+        <FaPalette className="text-3xl text-blue-200 animate-spin-slow" />
       ),
       label: "Creative Mind",
     },
     {
       icon: (
-        <FaUserAstronaut className="text-3xl text-orange-100 animate-bounce" />
+        <FaUserAstronaut className="text-3xl text-blue-100 animate-bounce" />
       ),
       label: "Adaptable Explorer",
     },
@@ -144,8 +144,8 @@ const About = () => {
   return (
     <section id="about" className="py-20 bg-black text-white">
       <div className="container mx-auto px-4 max-w-6xl">
-        <h2 className="text-4xl font-bold text-center mb-12">
-          <span className="text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-yellow-400">
+        <h2 className="text-4xl font-bold text-left mb-12">
+          <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-yellow-400">
             About Me
           </span>
         </h2>
@@ -156,10 +156,10 @@ const About = () => {
             {traits.map((trait, index) => (
               <div
                 key={index}
-                className="bg-[#0d0d0d] p-6 rounded-xl shadow-[0_0_25px_#f97316] hover:scale-[1.03] transition-transform flex flex-col items-center text-center"
+                className="bg-[#0d0d0d] p-6 rounded-xl shadow-[0_0_25px_#3b82f6] hover:scale-[1.03] transition-transform flex flex-col items-center text-center"
               >
                 {trait.icon}
-                <p className="mt-3 text-lg font-semibold text-orange-300">
+                <p className="mt-3 text-lg font-semibold text-blue-300">
                   {trait.label}
                 </p>
               </div>
@@ -170,7 +170,7 @@ const About = () => {
           <div className="md:w-2/3 text-gray-300 space-y-6 text-lg leading-relaxed">
             <p>
               Hi, I'm{" "}
-              <span className="text-orange-400 font-semibold">
+              <span className="text-blue-400 font-semibold">
                 Nafisa Chowdhury
               </span>
               , a passionate and adaptable web developer dedicated to creating
@@ -180,7 +180,7 @@ const About = () => {
             </p>
             <p>
               I began my programming journey in{" "}
-              <span className="text-orange-400 font-semibold">2024</span>, and
+              <span className="text-blue-400 font-semibold">2024</span>, and
               since then, coding has become more than just a skill — it’s my
               creative outlet. I thrive in solving real-world problems through
               thoughtful design and clean code.
